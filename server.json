@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "app.dealermax/public-search",
+  "description": "Keyless, public MCP server for the Italian automotive market: search used cars (REWIND/NOS), long-term rental (NLT) offers, dealers, and an Italian automotive knowledge base across the DealerMAX network.",
+  "version": "1.2.1",
+  "websiteUrl": "https://developers.dealermax.app/mcp",
+  "repository": {
+    "url": "https://github.com/DealerMax-app/dealermax-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.dealermax.app/mcp/"
+    }
+  ]
+}
