@@ -24,7 +24,7 @@ DealerMAX is the **Dealer Identity Layer** for Italian car dealers. This MCP ser
 inventory and automotive content across the DealerMAX network.
 
 Point any MCP-capable client, or your own agent, at the endpoint and it
-can search used cars, long-term rental offers, dealers, and an Italian automotive knowledge base.
+can search used vehicles, long-term rental offers, dealers, technical specifications and an Italian automotive FAQ.
 
 ```
 Endpoint:  https://mcp.dealermax.app/mcp
@@ -42,7 +42,7 @@ Registry:  app.dealermax/public-search
 | `get_vehicle_details` | Full detail for one vehicle: specs, price, images, dealer, podcast |
 | `get_nlt_offer_details` | Full detail for one NLT rental offer |
 | `find_dealer` | Directory of active dealers with search filters |
-| `get_market_intel` | Italian automotive knowledge base: guides, glossary, FAQ, news |
+| `get_market_intel` | Semantic search across the published FAQ on the Italian car market |
 | `get_vehicle_specs` | Public technical specs for Italian-market vehicles |
 
 The server is **read-only** and returns dealer-ready, structured data. No API key, no signup.
@@ -88,8 +88,7 @@ Public API is for a single dealer's own backend.
 
 ## License
 
-MIT for this repository's docs and examples. Content returned by the server (guides, glossary,
-FAQ, news) is **CC-BY-4.0** — reuse with attribution to DealerMAX.
+MIT for this repository's docs and examples. Content returned by the server is **CC-BY-4.0** — reuse with attribution to DealerMAX.
 
 ## Links
 
