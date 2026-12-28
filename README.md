@@ -95,6 +95,5 @@ FAQ, news) is **CC-BY-4.0** — reuse with attribution to DealerMAX.
 
 - 📚 Docs — https://developers.dealermax.app/mcp
 - 🧩 Dealer Public API — https://github.com/DealerMax-app/dealermax-public-api
-- 📦 PartnerMAX SDKs — [Python](https://github.com/DealerMax-app/partnermax-python) · [Node](https://github.com/DealerMax-app/partnermax-node)
 - 🟢 Status — https://status.dealermax.app
 - ✉️ support@dealermax.app
